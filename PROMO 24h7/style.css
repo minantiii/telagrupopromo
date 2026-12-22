@@ -24,18 +24,11 @@ main {
     gap: 15px; /* Espaçamento entre os elementos */
 }
 
-/* 1. Logo */
-.logo-perfil {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-    border: 3px solid white;
-    object-fit: cover;
-}
-
-/* 2. Título e Descrição */
-h1 {
-    font-size: 1.8em;
+/* Foco visível para navegação por teclado */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #ffd400;
+    outline-offset: 3px;
 }
 
 p {
@@ -43,19 +36,127 @@ p {
     opacity: 0.9;
 }
 
-/* 3. Ícones de Redes Sociais */
-.social-icons {
+/* 1. Primeira tela (hero) */
+.hero {
+    width: 100%;
     display: flex;
-    gap: 25px; /* Espaço entre os ícones */
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
 }
 
-.social-icons a img {
-    width: 30px; /* Tamanho dos ícones */
+.marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo-perfil {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 3px solid white;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.marca-nome {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 1.5em;
+    line-height: 1.2;
+}
+
+.hero .lojas {
+    font-weight: bold;
+}
+
+.prova {
+    background-color: rgba(255,255,255,0.18);
+    border-radius: 999px;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 0.85em;
+    opacity: 1;
+}
+
+.cta-whatsapp {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #12843f;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2em;
+    line-height: 1.2;
+    padding: 18px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
     transition: transform 0.2s;
 }
 
-.social-icons a:hover img {
-    transform: scale(1.1);
+.cta-whatsapp img {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.cta-whatsapp:hover {
+    transform: scale(1.03);
+}
+
+.confianca {
+    font-size: 0.85em;
+    margin-top: -4px;
+}
+
+.cta-telegram {
+    width: 100%;
+    display: block;
+    border: 2px solid white;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 20px;
+    transition: background-color 0.2s;
+}
+
+.cta-telegram:hover {
+    background-color: rgba(255,255,255,0.15);
+}
+
+.redes-rodape {
+    display: flex;
+    gap: 8px;
+    font-size: 0.85em;
+}
+
+.redes-rodape a {
+    color: white;
+}
+
+@media (min-width: 480px) {
+    .logo-perfil {
+        width: 88px;
+        height: 88px;
+    }
+
+    .marca-nome {
+        font-size: 1.6em;
+    }
+
+    .hero h1 {
+        font-size: 1.7em;
+    }
 }
 
 /* 4. Card de Destaque */
